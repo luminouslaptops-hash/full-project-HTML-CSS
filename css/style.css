@@ -1,0 +1,193 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Navrbar Start */
+
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    background: #f1e05e;
+    padding: 25px 40px;
+    align-items: center;
+}
+.logo{
+    font-size: 26px;
+    color: blue;
+    font-weight: bold;
+}
+ul{
+    list-style: none;
+    display: flex;
+    gap: 16px;
+}
+
+ul li a{
+    text-decoration: none;
+    font-size: 20px;
+}
+.btn{
+    background: #2b00ff;
+    font-size: 18px;
+    font-weight: 700;
+    text-decoration: none;
+    padding: 10px 30px;
+    border-radius: 10px;
+    color: aqua;
+}
+/* Navbar End */
+/* Banner section Start */
+.banner{
+    background: #f87e32;
+    height: 90vh;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+}
+.hero h1{
+    font-size: 80px;
+    color: aliceblue;
+    margin-bottom: 20px;
+}
+.hero p{
+    font-size: 25px;
+    color: rgb(53, 246, 249);
+    margin-bottom: 40px;
+    padding: 0px 150px;
+    text-align: justify;
+}
+.hero a{
+    background: #f53c3c;
+    font-size: 18px;
+    font-weight: 700;
+    text-decoration: none;
+    padding: 10px 30px;
+    border-radius: 10px;
+    color: aqua;
+}
+/* Banner section End */
+/* Course section Start */
+.course h2{
+    text-align: center;
+    margin: 40px 0;
+    font-size: 40px;
+}
+.card{
+    display: flex;
+    justify-content: space-between;
+    margin: 40px 0px 40px 100px;
+    width: 1320px;
+    text-align: center;
+
+}
+.cardone{
+    width: 400px;
+    padding: 40px;
+    background: antiquewhite;
+    box-shadow: 0 8px 16px 0 rgba(255, 0, 0, 0.2);
+    border: 1px solid blue;
+    border-radius: 15px;
+
+}
+.cardone h5{
+    font-size: 20px;
+    margin: 10px 0;
+
+}
+.cardone p{
+    text-align: justify;
+}
+/* Course section End */
+/* Reviews section Start */
+.review{
+    background: #59ecfa;
+    padding: 80px 20px;
+    text-align: center;
+    margin: 20px 0;
+}
+.review h2{
+    font-size: 40px;
+    margin: 40px 0;
+    color: #090455;
+}
+.review-p{
+    display: flex;
+    padding: 0px 50px;
+    justify-content: space-between;
+}
+.review-details{
+    background: #fff;
+    border-radius: 30px;
+    border: 1px solid green;
+}
+.review-details img{
+    height: 200px;
+    width: 200px;
+    border-radius: 50%;
+}
+/* Reviews section End */
+/* Contact section start */
+.contact{
+    background: #939a7063;
+    padding: 40px 20px;
+    text-align: center;
+    margin-top: 30px;
+}
+.contact h2{
+    font-size: 40px;
+    margin: 40px 0;
+    color: #ff760e;
+}
+.contact-wrapper{
+    width: 1320px;
+    display: flex;
+    margin: 0 auto;
+    gap: 50px;
+    justify-content: space-between;
+}
+.flex{
+    display: flex;
+    gap: 50px;
+    justify-content: space-between;
+    margin-bottom: 50px;
+}
+.m-card{
+    width: 250px;
+    background: whitesmoke;
+    padding: 40px;
+    border-radius: 10px;
+}
+.m-card img{
+    width: 50px;
+}
+.contact-form{
+    background: #dfff8d;
+    width: 80%;
+}
+.form-fillup{
+    background: #fff;
+    padding: 50px;
+}
+.emaran{
+    display: flex;
+    justify-content: center;
+}
+.form-fillup input{
+    display: block;
+}
+.form-fillup textarea{
+    display: block;
+}
+/* Contact section End */
+/* Footer section Start */
+footer{
+    display: flex;
+    justify-content: space-between;
+    background: #000000;
+    padding: 25px 40px;
+    align-items: center;
+}
+/* Footer section End */
